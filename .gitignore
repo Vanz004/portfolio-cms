@@ -1,0 +1,36 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Testing
+coverage/
+
+# Production Build
+/build
+/dist
+
+# Misc
+.DS_Store
+*.pem
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Vite
+vite.config.ts.timestamp-*
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Gemini/Antigravity
+.gemini/
+antigravity/
+tmp/
+build_log.txt
+build_log_utf8.txt
